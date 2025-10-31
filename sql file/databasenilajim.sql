@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Oct 31, 2025 at 07:09 AM
+-- Generation Time: Oct 31, 2025 at 08:22 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -40,7 +40,25 @@ CREATE TABLE `activitylogs` (
 
 INSERT INTO `activitylogs` (`id`, `user_id`, `action_made`, `created_at`) VALUES
 (1106, 87, 'ADD- NAME: DADASDDASDASD, QUANTITY: 12, UNIT: DASDAS, IMAGES: DASDAS, MFG: 2024-08-22, EXP: 2025-05-22, DESCRIPTION: DASDAS, created_by: 87, created_at: 2024-08-22 16:54:25, updated_at: 2024-08-22 16:54:25, ARCHIVED:', '2024-08-22 16:54:25'),
-(1107, 87, 'ADD- NAME: ff, QUANTITY: 2, UNIT: DASDAS, IMAGES: user-1761889927.png, MFG: 2025-10-09, EXP: 2025-10-22, DESCRIPTION: dasdad, created_by: 87, created_at: 2025-10-31 13:52:07, updated_at: 2025-10-31 13:52:07, ARCHIVED:', '2025-10-31 13:52:07');
+(1107, 87, 'ADD- NAME: ff, QUANTITY: 2, UNIT: DASDAS, IMAGES: user-1761889927.png, MFG: 2025-10-09, EXP: 2025-10-22, DESCRIPTION: dasdad, created_by: 87, created_at: 2025-10-31 13:52:07, updated_at: 2025-10-31 13:52:07, ARCHIVED:', '2025-10-31 13:52:07'),
+(1108, 87, 'ADD- user_pic: user-1761892271.png, first_name: QUEKENETH S., last_name: LACANARIA, email: QueCode, password: 12345678, position: Admin, created_at: 2025-10-31 14:31:11, update_at: 2025-10-31 14:31:11, ARCHIVED:', '2025-10-31 14:31:11'),
+(1109, 87, 'UPDATED User Name \"\" at \"2025-10-31 14:36:28\". OLD DATA: {\"id\":397,\"name\":\"DADASDDASDASD\",\"quantity\":12,\"unit\":\"DASDAS\",\"MFG\":\"2024-08-22\",\"EXP\":\"2025-05-22\",\"IMAGES\":\"DASDAS\",\"created_by\":87,\"created_at\":\"2024-08-22 16:54:25\",\"updated_at\":\"2024-08-22 16:54:25\",\"DESCRIPTION\":\"DASDAS\",\"ARCHIVED\":0} NEW DATA: {\"name\":\"Soy Sauce\",\"DESCRIPTION\":\"Seasoning\",\"quantity\":\"12\",\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\"}', '2025-10-31 14:36:28'),
+(1110, 87, 'UPDATED User Name \"\" at \"2025-10-31 14:36:46\". OLD DATA: {\"id\":397,\"name\":\"Soy Sauce\",\"quantity\":12,\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\",\"IMAGES\":\"DASDAS\",\"created_by\":87,\"created_at\":\"2024-08-22 16:54:25\",\"updated_at\":\"2025-10-31 14:36:28\",\"DESCRIPTION\":\"DASDAS\",\"ARCHIVED\":0} NEW DATA: {\"name\":\"Soy Sauce\",\"DESCRIPTION\":\"Seasoning\",\"quantity\":\"12\",\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\"}', '2025-10-31 14:36:46'),
+(1111, 87, 'UPDATED PRODUCT IMAGE \"\" at \"2025-10-31 14:37:09\". OLD DATA: \"DASDAS\" NEW DATA: \"product-1761892629.jpg\"', '2025-10-31 14:37:09'),
+(1112, 87, 'UPDATED User Name \"\" at \"2025-10-31 14:45:33\". OLD DATA: {\"id\":397,\"name\":\"Soy Sauce\",\"quantity\":12,\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\",\"IMAGES\":\"product-1761892629.jpg\",\"created_by\":87,\"created_at\":\"2024-08-22 16:54:25\",\"updated_at\":\"2025-10-31 14:37:09\",\"DESCRIPTION\":\"DASDAS\",\"ARCHIVED\":0} NEW DATA: {\"name\":\"Soy Sauce\",\"DESCRIPTION\":\"Seasonings\",\"quantity\":\"12\",\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\"}', '2025-10-31 14:45:33'),
+(1113, 87, 'UPDATED User Name \"\" at \"2025-10-31 14:47:27\". OLD DATA: {\"id\":397,\"name\":\"Soy Sauce\",\"quantity\":12,\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\",\"IMAGES\":\"product-1761892629.jpg\",\"created_by\":87,\"created_at\":\"2024-08-22 16:54:25\",\"updated_at\":\"2025-10-31 14:45:33\",\"DESCRIPTION\":\"DASDAS\",\"ARCHIVED\":0} NEW DATA: {\"name\":\"Soy Sauce\",\"DESCRIPTION\":\"s\\r\\n\",\"quantity\":\"12\",\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\"}', '2025-10-31 14:47:27'),
+(1114, 87, 'UPDATED User Name \"\" at \"2025-10-31 14:56:01\". OLD DATA: {\"id\":397,\"name\":\"Soy Sauce\",\"quantity\":12,\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\",\"IMAGES\":\"product-1761892629.jpg\",\"created_by\":87,\"created_at\":\"2024-08-22 16:54:25\",\"updated_at\":\"2025-10-31 14:47:27\",\"DESCRIPTION\":\"DASDAS\",\"ARCHIVED\":0} NEW DATA: {\"name\":\"Soy Sauce\",\"DESCRIPTION\":\"d\",\"quantity\":\"12\",\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\"}', '2025-10-31 14:56:01'),
+(1115, 87, 'UPDATED User Name \"\" at \"2025-10-31 14:59:29\". OLD DATA: {\"id\":397,\"name\":\"Soy Sauce\",\"quantity\":12,\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\",\"IMAGES\":\"product-1761892629.jpg\",\"created_by\":87,\"created_at\":\"2024-08-22 16:54:25\",\"updated_at\":\"2025-10-31 14:56:01\",\"DESCRIPTION\":\"DASDAS\",\"ARCHIVED\":0} NEW DATA: {\"name\":\"Soy Sauce\",\"DESCRIPTION\":\"Seasoning\",\"quantity\":\"12\",\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\"}', '2025-10-31 14:59:29'),
+(1116, 87, 'UPDATED User Name \"\" at \"2025-10-31 15:00:14\". OLD DATA: {\"id\":398,\"name\":\"ff\",\"quantity\":2,\"unit\":\"DASDAS\",\"MFG\":\"2025-10-09\",\"EXP\":\"2025-10-22\",\"IMAGES\":\"user-1761889927.png\",\"created_by\":87,\"created_at\":\"2025-10-31 13:52:07\",\"updated_at\":\"2025-10-31 13:52:07\",\"DESCRIPTION\":\"dasdad\",\"ARCHIVED\":0} NEW DATA: {\"name\":\"Ketchup\",\"DESCRIPTION\":\"Seasoning\",\"quantity\":\"14\",\"unit\":\"DASDAS\",\"MFG\":\"2025-10-09\",\"EXP\":\"2027-12-22\"}', '2025-10-31 15:00:14'),
+(1117, 87, 'UPDATED User Name \"\" at \"2025-10-31 15:00:28\". OLD DATA: {\"id\":398,\"name\":\"Ketchup\",\"quantity\":14,\"unit\":\"DASDAS\",\"MFG\":\"2025-10-09\",\"EXP\":\"2027-12-22\",\"IMAGES\":\"user-1761889927.png\",\"created_by\":87,\"created_at\":\"2025-10-31 13:52:07\",\"updated_at\":\"2025-10-31 15:00:14\",\"DESCRIPTION\":\"Seasoning\",\"ARCHIVED\":0} NEW DATA: {\"name\":\"Ketchup\",\"DESCRIPTION\":\"Seasoning\",\"quantity\":\"14\",\"unit\":\" pcs\",\"MFG\":\"2025-10-09\",\"EXP\":\"2027-12-22\"}', '2025-10-31 15:00:28'),
+(1118, 87, 'UPDATED User Name \"\" at \"2025-10-31 15:00:37\". OLD DATA: {\"id\":397,\"name\":\"Soy Sauce\",\"quantity\":12,\"unit\":\"pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\",\"IMAGES\":\"product-1761892629.jpg\",\"created_by\":87,\"created_at\":\"2024-08-22 16:54:25\",\"updated_at\":\"2025-10-31 14:59:29\",\"DESCRIPTION\":\"Seasoning\",\"ARCHIVED\":0} NEW DATA: {\"name\":\"Soy Sauce\",\"DESCRIPTION\":\"Seasoning\",\"quantity\":\"12\",\"unit\":\" pcs\",\"MFG\":\"2024-08-22\",\"EXP\":\"2026-10-22\"}', '2025-10-31 15:00:37'),
+(1119, 87, 'UPDATED PRODUCT IMAGE \"\" at \"2025-10-31 15:00:51\". OLD DATA: \"user-1761889927.png\" NEW DATA: \"product-1761894051.jpg\"', '2025-10-31 15:00:51'),
+(1120, 87, 'ADD- user_pic: user-1761894116.jpg, first_name: ELON, last_name: MUSK, email: Elonmusk123, password: 12345678, position: User, created_at: 2025-10-31 15:01:56, update_at: 2025-10-31 15:01:56, ARCHIVED:', '2025-10-31 15:01:56'),
+(1121, 87, '{\"DELETED row\":{\"NAME\":null,\"QUANTITY\":null,\"UNIT\":null}}', '2025-10-31 15:02:30'),
+(1122, 194, 'UPDATED USER IMAGE\"\" at \"2025-10-31 15:15:52\".OLD DATA:\"user-1686613890.jpg\"NEW DATA:\"user-1761894952.png\"', '2025-10-31 15:15:52'),
+(1123, 194, 'UPDATED User Name \"QUEKENETH S.\" at \"2025-10-31 15:16:19\". OLD DATA: {\"id\":87,\"User Name\":\"HOMMAR\",\"\":\"BORRES\",\"password\":\"hatdog123\",\"\":\"hommarborres123\",\"\":\"Admin\",\"user_pic\":\"user-1761894952.png\",\"created_at\":\"2023-05-16 08:50:45\",\"update_at\":\"2025-10-31 15:15:52\",\"ARCHIVED\":0} NEW DATA: {\"\":\"Admin\",\"User Name\":\"QUEKENETH S.\",\"\":\"LACANARIA\",\"\":\"QueCode\",\"password\":\"12345678\"}', '2025-10-31 15:16:19'),
+(1124, 194, 'UPDATED User Name \"ADMIN\" at \"2025-10-31 15:18:27\". OLD DATA: {\"id\":194,\"User Name\":\"QUEKENETH S.\",\"\":\"LACANARIA\",\"password\":\"12345678\",\"\":\"QueCode\",\"\":\"Admin\",\"user_pic\":\"user-1761892271.png\",\"created_at\":\"2025-10-31 14:31:11\",\"update_at\":\"2025-10-31 14:31:11\",\"ARCHIVED\":0} NEW DATA: {\"\":\"Admin\",\"User Name\":\"ADMIN\",\"\":\"2\",\"\":\"ADMIN2\",\"password\":\"12345678\"}', '2025-10-31 15:18:27'),
+(1125, 194, 'UPDATED USER IMAGE\"\" at \"2025-10-31 15:19:43\".OLD DATA:\"user-1761892271.png\"NEW DATA:\"user-1761895183.png\"', '2025-10-31 15:19:43');
 
 -- --------------------------------------------------------
 
@@ -64,7 +82,12 @@ INSERT INTO `loginlogs` (`id`, `user_id`, `login_logout`, `created_at`) VALUES
 (185, 87, 'User \"hommarborres123\" logged out at \"2024-08-22 16:53:42\"', '2024-08-22 16:53:42'),
 (186, 87, 'User \"hommarborres123\" logged in at \"2024-08-22 16:53:54\"', '2024-08-22 16:53:54'),
 (187, 87, 'User \"hommarborres123\" logged out at \"2024-08-22 16:54:52\"', '2024-08-22 16:54:52'),
-(188, 87, 'User \"hommarborres123\" logged in at \"2025-10-31 13:50:44\"', '2025-10-31 13:50:44');
+(188, 87, 'User \"hommarborres123\" logged in at \"2025-10-31 13:50:44\"', '2025-10-31 13:50:44'),
+(189, 87, 'User \"hommarborres123\" logged out at \"2025-10-31 14:25:53\"', '2025-10-31 14:25:53'),
+(190, 87, 'User \"hommarborres123\" logged in at \"2025-10-31 14:29:23\"', '2025-10-31 14:29:23'),
+(191, 87, 'User \"hommarborres123\" logged out at \"2025-10-31 15:14:06\"', '2025-10-31 15:14:06'),
+(192, 194, 'User \"QueCode\" logged in at \"2025-10-31 15:14:31\"', '2025-10-31 15:14:31'),
+(193, 194, 'User \"QueCode\" logged out at \"2025-10-31 15:21:00\"', '2025-10-31 15:21:00');
 
 -- --------------------------------------------------------
 
@@ -92,8 +115,8 @@ CREATE TABLE `products` (
 --
 
 INSERT INTO `products` (`id`, `NAME`, `QUANTITY`, `UNIT`, `MFG`, `EXP`, `IMAGES`, `created_by`, `created_at`, `updated_at`, `DESCRIPTION`, `ARCHIVED`) VALUES
-(397, 'DADASDDASDASD', 12, 'DASDAS', '2024-08-22', '2025-05-22', 'DASDAS', 87, '2024-08-22 16:54:25', '2024-08-22 16:54:25', 'DASDAS', 0),
-(398, 'ff', 2, 'DASDAS', '2025-10-09', '2025-10-22', 'user-1761889927.png', 87, '2025-10-31 13:52:07', '2025-10-31 13:52:07', 'dasdad', 0);
+(397, 'Soy Sauce', 12, ' pcs', '2024-08-22', '2026-10-22', 'product-1761892629.jpg', 87, '2024-08-22 16:54:25', '2025-10-31 15:00:37', 'Seasoning', 0),
+(398, 'Ketchup', 14, ' pcs', '2025-10-09', '2027-12-22', 'product-1761894051.jpg', 87, '2025-10-31 13:52:07', '2025-10-31 15:00:51', 'Seasoning', 0);
 
 -- --------------------------------------------------------
 
@@ -119,7 +142,8 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `first_name`, `last_name`, `password`, `email`, `position`, `user_pic`, `created_at`, `update_at`, `ARCHIVED`) VALUES
-(87, 'HOMMAR', 'BORRES', 'hatdog123', 'hommarborres123', 'Admin', 'user-1686613890.jpg', '2023-05-16 08:50:45', '2023-06-13 07:52:10', 0);
+(87, 'QUEKENETH S.', 'LACANARIA', '12345678', 'QueCode', 'Admin', 'user-1761894952.png', '2023-05-16 08:50:45', '2025-10-31 15:16:19', 0),
+(194, 'ADMIN', '2', '12345678', 'ADMIN2', 'Admin', 'user-1761895183.png', '2025-10-31 14:31:11', '2025-10-31 15:19:43', 0);
 
 --
 -- Indexes for dumped tables
@@ -160,13 +184,13 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT for table `activitylogs`
 --
 ALTER TABLE `activitylogs`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1108;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1126;
 
 --
 -- AUTO_INCREMENT for table `loginlogs`
 --
 ALTER TABLE `loginlogs`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=189;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=194;
 
 --
 -- AUTO_INCREMENT for table `products`
@@ -178,7 +202,7 @@ ALTER TABLE `products`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=194;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=196;
 
 --
 -- Constraints for dumped tables

@@ -28,6 +28,7 @@ if (!$row) {
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $NAME = $_POST['NAME'];
+    $DESCRIPTION = $_POST['DESCRIPTION'];
     $QUANTITY = $_POST['QUANTITY'];
     $MFG = $_POST['MFG'];
     $EXP = $_POST['EXP'];
@@ -35,9 +36,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     try {
         // Update the product record
-        $sql = "UPDATE products SET NAME=?, QUANTITY=?, UNIT=?, MFG=?, EXP=?, updated_at=? WHERE id=?";
+        $sql = "UPDATE products SET NAME=?, DESCRIPTION=?, QUANTITY=?, UNIT=?, MFG=?, EXP=?, updated_at=? WHERE id=?";
         $stmt = $conn->prepare($sql);
-        $stmt->execute([$NAME, $QUANTITY, $UNIT, $MFG, $EXP, date('Y-m-d H:i:s'), $id]);
+        $stmt->execute([$NAME, $DESCRIPTION, $QUANTITY, $UNIT, $MFG, $EXP, date('Y-m-d H:i:s'), $id]);
 
         // Create log message with the old and new data
         $log_message = 'UPDATED User Name "'.$first_name.'" at "'.date('Y-m-d H:i:s').'". OLD DATA: '.json_encode($row).' NEW DATA: '.json_encode(array_intersect_key($_POST, $row));

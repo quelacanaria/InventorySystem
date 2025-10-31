@@ -57,7 +57,7 @@
                         <span><?=$user['first_name']?></span>
                         <label style="text-weight:bold;">Last Name:</label>
                         <span><?=$user['last_name']?></span>
-                        <label style="text-weight:bold;">Email:</label>
+                        <label style="text-weight:bold;">Username:</label>
                         <span><?=$user['email']?></span>
                         <label style="text-weight:bold;">Password:</label>
                         <span><?=$user['password']?></span>
