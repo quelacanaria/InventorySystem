@@ -1,0 +1,209 @@
+body {
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+ border: black 1px solid;
+  margin-left: 38%;
+ width: 400px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.container-users{
+  margin-bottom: 10%;
+  margin-left: 20%;
+  border: black 1px solid;
+ width: 400px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+img{
+  border: black 1px solid;
+}
+
+h2 {
+  text-align: center;
+}
+
+form {
+  margin-top: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+}
+#but{
+  width: 30%;
+  height: 4vh;
+}
+#search{
+  margin-bottom: 30px;
+  margin-left: 10px;
+  width: 60%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+  height: 5vh;
+}
+input[type="password"],
+input[type="text"],
+input[type="number"],
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+}
+label{
+  font-weight: bold;
+}
+
+button {
+  margin-top: 20px;
+  padding: 8px 16px;
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.adduser{
+  padding: 8px 16px;
+  border: none;
+  border-radius: 3px;
+  background-color: #4CAF50;
+  font-size: 14px;
+  color: #fff;
+  text-decoration: none;
+
+}
+.adduser:hover{
+  background-color: #45a049;
+}
+button:hover {
+  background-color: #45a049;
+}
+.quan{
+  display: inline-block;
+  width: 40%;
+}
+.unit{
+  margin-left: 10px;
+   display: inline-block;
+    width: 40%;
+}
+.MFG{
+display: inline-block;
+}
+.EXP{
+   margin-left: 17px;
+  display: inline-block;
+}
+p.responseMessage, p.responseupdateMessage{
+  font-size: 18px;
+  text-align: center;
+  margin-top: 3%;
+  background: rgba(0, 128, 0, 0.1);
+  padding: 20px;
+  position: absolute;
+  margin-left: 39%;
+  animation: fadeOut 5s forwards;
+}
+@keyframes fadeOut {
+            0% {
+                opacity: 100%;
+            }
+            100% {
+                opacity: 0;
+                display: none;
+            }
+        }
+@media print {
+ body {
+                visibility: hidden;
+            }
+            .dash-content,
+            .dash-content * {
+                visibility: visible;
+            }
+            .dash-content {
+                position: absolute;
+                left: 0;
+                top: 0;
+            }
+            button {
+                display: none; /* Hide the print button when printing */
+            }
+            .HIDEPIC{
+                display: none; /* Hide the action column when printing */
+            }
+            .HIDECA{
+                display: none; /* Hide the action column when printing */
+            }
+            .HIDE {
+                display: none; /* Hide the action column when printing */
+            }
+            .dash-content {
+                overflow: visible !important; /* Allow table content to overflow when printing */
+            }
+        
+        #customers th:nth-child(9),
+        #customers td:nth-child(9) {
+            width: 15%; /* Set the width of Created At & Update At column to 15% */
+        }
+        .CT{
+            width: 15%;
+        }
+
+table {
+                border: 1px solid #cacaca;
+                border-collapse: collapse;
+                font-size: 15px;
+                  width: 100%;
+            }
+            thead{
+              height: 20px;
+
+            }
+            tr{
+              font-size: 5px;
+            }
+            th{
+               border: 1px solid #cacaca;
+                border-collapse: collapse;
+                font-size: 10px;
+              
+            }
+            td{
+               border: 1px solid #cacaca;
+                border-collapse: collapse;
+                font-size: 1px;
+               
+            }
+            table th {
+                font-size: 10px;
+                text-transform: uppercase;
+                text-align: center;
+                background: #f4f6f9;
+            }
+            table td {
+                font-size: 10px;
+                text-align: center;
+               
+            }
+
+    }
+    
+          

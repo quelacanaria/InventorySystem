@@ -1,0 +1,81 @@
+#customers {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#customers td, #customers th {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+#customers tr:nth-child(even){background-color: #f2f2f2;}
+
+#customers tr:hover {background-color: #ddd;}
+
+#customers th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: center;
+  background-color: #04AA6D;
+  color: white;
+}
+.AVONPIC{
+  width: 100%;
+}
+#date, #mfg1{
+  margin-top: 10px;
+  font-weight: bold;
+  display: inline-block;
+}
+#date0, #mfg2{
+  display: inline-block;
+  font-weight: normal;
+}
+#date1, #exp1{
+  margin-top: 10px;
+  font-weight: bold;
+  display: inline-block;
+}
+#date2, #exp2{
+  display: inline-block;
+  font-weight: normal;
+}
+p.responseMessage, p.responseupdateMessage{
+  font-size: 18px;
+  text-align: center;
+  margin-top: 33px;
+  background: rgba(0, 128, 0, 0.1);
+  padding: 20px;
+  position: absolute;
+  margin-left: 43%;
+  animation: fadeOut 5s forwards;
+}
+@keyframes fadeOut {
+            0% {
+                opacity: 100%;
+            }
+            100% {
+                opacity: 0;
+                display: none;
+            }
+        }
+.action-dropdown{
+  height: 30px;
+  font-size: 15px;
+}
+   
+.dropdown4 {
+    position: relative;
+}
+
+.dropdown-menu4 {
+    position: absolute;
+    bottom: 100%;
+    left: 0;
+    color: white;
+    background-color: white;
+    display: none;
+    
+}

@@ -1,0 +1,240 @@
+
+body#loginBody{
+	background: url('../pics/black.jpg') no-repeat center center fixed;
+	background-size: cover;
+}
+div.loginHeader{
+	text-align: center;
+}
+div.loginHeader{
+	margin-bottom: 60px;
+}
+div.loginHeader h1{
+	font-size: 100px;
+	color: #f685a2;
+	padding: 0px;
+	margin: 0px;
+}
+div.loginHeader p{
+	color:#f685a2;
+    font-size: 50px;
+	margin: 0px; 
+	text-transform: uppercase;
+	display: inline-block;
+}
+div.loginHeader p:after{
+	content: '';
+	display: block;
+	height: 5px;
+	background: #f685a2;
+	margin: 0 auto;
+}
+div.loginBody form{
+	margin: 0 auto;
+	width: 450px;
+	background: rgba(0,0,0,.5);
+	padding: 50px;
+	border: 10px solid #fff;
+	border-radius: 8px;
+}
+div.loginInputContainer{
+	margin-top: 20px;
+}
+div.loginInputContainer label{
+	display: block;
+	text-transform: uppercase;
+	font-size: 20px;
+	font-weight: bold;
+	color: #fff;
+}
+div.loginInputContainer input{
+	height: 30px;
+	width: 100%;
+	border: 2px solid #d40339;
+	font-size: 20px;
+	padding: 5px;
+	text-align: center;
+
+}
+div.loginButtonContainer{
+	margin-top: 40px;
+	text-align: center;
+}
+div.loginButtonContainer button{
+	font-size: 20px;
+	padding: 10 px 20px;
+	background: #f685a2;
+	border: none;
+	color: #fff;
+}
+
+div.header{
+	width:20%;
+	background: $f685a1;
+	padding:10px 100px;
+	text-align: right;
+}
+
+div.header{
+	width:85%;
+	height:20px;
+	background: #f685a1;
+}
+div.banner{
+	background: url('../pics/avon.jpg')  center ;
+	background-size: cover;
+<}
+div.homepageContainer{
+	width: 100%;
+	max-width: 900px;
+	height: 100vh;
+	margin: 0 auto;
+}
+div.bannerHeader h1{
+	font-size: 100px;
+	color: #f685a2;
+	padding: 0px;
+	margin: 0px;
+}
+div.bannerHeader p{
+	color:#f685a2;
+    font-size: 50px;
+	margin: 0px; 
+	text-transform: uppercase;
+	display: inline-block;
+}
+
+/* DASHBOARD STYLE*/
+#dashboardMainContainer{
+	display: flex;
+	flex-direction: row;
+}
+div.dashboard_sidebar{
+	width:20%;
+	background: #323232;
+	height: 100vh;
+}
+div.dashboard_content_container{
+	width:80%;
+	background: #f4f6f9;
+}
+h3.dashboard_logo{
+	color:#f685a1;
+	font-size: 80px;
+	text-align: center;
+}
+div.dashboard_sidebar_user{
+	text-align: center;
+	position: relative;
+	padding-bottom: 20px;
+	border-bottom: 1px solid #fff;
+}
+div.dashboard_sidebar_user img{
+	width:80px;
+	display: inline-block;
+	border-radius: 50%;
+	border:2px solid #f685a1;
+	margin-right:5px;
+	vertical-align: middle;
+}
+div.dashboard_sidebar_user span{
+	top:20%;
+	font-size:18px;
+	text-transform: uppercase;
+	color:#fff;
+	display: inline-block;
+}
+ul.dashboard_menu_lists{
+	margin-top:20px;
+	
+}
+ul.dashboard_menu_lists li{
+	padding: 15px 15px;
+	text-transform: uppercase;
+}
+ul.dashboard_menu_lists li a{
+	text-decoration: none;
+	color: #fff;
+	display: block;
+	font-size: 20px;
+}
+ul.dashboard_menu_list li a i{
+	font-size: 25px;
+}
+ul.dashboard_menu_lists li.menuActive{
+	background: #f685a1;
+	color: #fff;
+}
+
+ul.dashboard_menu_lists li:hover{
+	background: #f685a1;
+	color: #fff;
+	transition: 0.3s all;
+}
+div.dashboar_topNav{
+	background: #fff;
+	padding: 20px;
+}
+div.dashboard_topNav a{
+	color: #848383;
+	font-size:18px;
+	text-decoration: none;
+}
+a.logoutBtn{
+	float: right;
+
+}
+div.dashboard_content{
+	padding: 50px 10px 10px 10px;
+}
+
+div.dashboard_content_main{
+	background: #fff;
+	max-height: 800px;
+	height: 100%;
+}
+#ERRORDESIGN2{
+	margin-left: 52%;
+	margin-top: 5%;
+	position: absolute;
+	text-align: center;
+	background: white;
+	padding: 10px 5px;
+	font-size: 20px ;
+	color: red;
+	animation: shake 0.5s ease-in-out;
+	
+}
+
+#ERRORDESIGN{
+	margin-left: 37%;
+	margin-top: 5%;
+	position: absolute;
+	text-align: center;
+	background: white;
+	padding: 10px 5px;
+	font-size: 20px ;
+	color: red;
+	animation: shake 0.5s ease-in-out;
+	
+}
+@keyframes fadeOut {
+            0% {
+                opacity: 100%;
+            }
+            100% {
+                opacity: 0;
+                display: none;
+            }
+        }
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translateX(-10px);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translateX(10px);
+  }
+}
